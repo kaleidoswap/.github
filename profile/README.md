@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/kaleidoswap-cover.jpg" alt="KaleidoSwap: trustless swaps on Bitcoin layers" width="100%">
+</p>
+
 ## KaleidoSwap
 
 Non-custodial atomic swap provider for bitcoin, stablecoins, and other assets across Bitcoin layers. Built for humans and AI agents alike.
